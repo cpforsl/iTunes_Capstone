@@ -1,0 +1,59 @@
+:root {
+  --bg: #0f1115;
+  --card: rgba(255,255,255,0.04);
+  --card-border: rgba(255,255,255,0.08);
+  --text: #e6f0ff;
+  --muted: #a8b3cf;
+  --accent: #00d4ff;
+  --accent-2: #8a2be2;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(138,43,226,0.3), transparent),
+              radial-gradient(1200px 600px at 110% 10%, rgba(0,212,255,0.25), transparent),
+              var(--bg);
+  color: var(--text);
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.im-card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(10px);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.im-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.im-badge {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border: none;
+  color: #02101a;
+  font-weight: 600;
+}
+
+.im-pill {
+  background: transparent;
+  border: 1px solid var(--card-border);
+  color: var(--muted);
+}
+
+.search-hero {
+  background: linear-gradient(180deg, rgba(0,0,0,0.0), rgba(0,0,0,0.35));
+  border-radius: 18px;
+  border: 1px solid var(--card-border);
+}
+
+footer {
+  color: var(--muted);
+}
